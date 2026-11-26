@@ -77,11 +77,11 @@ Para habilitar las funciones de geolocalización, trazado de rutas e inteligenci
    Se utiliza para renderizar el mapa interactivo directamente dentro de la interfaz móvil nativa en Android Studio, permitiendo mostrar la ubicación actual del usuario, puntos de referencia y el trazado visual de las rutas accesibles.
    ![Documentación Maps SDK for Android](docs/api-maps-sdk.png)
 
-2. **Proyecto en Google Cloud (`UBIMEX`):**
+3. **Proyecto en Google Cloud (`UBIMEX`):**
    Centraliza la administración de los servicios, cuotas y credenciales necesarias para conectar la aplicación móvil con las APIs de mapas e inteligencia artificial de Google.
    ![Proyecto UBIMEX en Google Cloud](docs/gcp-proyecto-ubimex.png)
 
-3. **Gemini API (Clave de autenticación):**
+4. **Gemini API (Clave de autenticación):**
    Se generó una clave de API dedicada dentro del proyecto para conectar la app con los modelos de Gemini. Esta integración permite clasificar las opciones de ruta según las necesidades del usuario, traducir información a lenguaje claro y analizar fotografías en la función *Evaluar lugar*.
    > **Nota de seguridad:** Por buenas prácticas de desarrollo, la clave de API real se mantiene protegida fuera del repositorio público mediante variables locales (`local.properties`).
    ![Configuración de API Key de Gemini](docs/api-gemini-key.png)
@@ -116,3 +116,8 @@ Para habilitar las funciones de geolocalización, trazado de rutas e inteligenci
 
 ### Impacto esperado
 Ubimex busca que las personas con barreras de movilidad o dificultades para acceder a información urbana clara puedan desplazarse, consultar su entorno y reaccionar ante emergencias con mayor autonomía, confianza y equidad en su vida diaria.
+
+Enlace a la app demostrable.
+* **Enlace interactivo:** https://drive.google.com/file/d/1zN0kYWgy_gRwMd8Ol0x6-HN8GZT24dhb/view?usp=sharing
+
+
